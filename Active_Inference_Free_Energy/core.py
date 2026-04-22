@@ -1,5 +1,7 @@
 import numpy as np
 
+import utils.transport
+import utils.session
 def compute_free_energy(obs, pred_obs, entropy):
     # Active Inference: Minimize 'Surprise' (Free Energy)
     # Surprise = Error between prediction and reality + Entropy
